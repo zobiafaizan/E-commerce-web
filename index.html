@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOBIA - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">ZOBIA</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Discover Your Perfect Style</h2>
+
+            <p>
+                Upgrade your wardrobe with our
+                latest fashion collection.
+            </p>
+
+            <a href="#products" class="shop-btn">
+                Shop Now
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800"
+                alt="Fashion Shopping">
+        </div>
+    </section>
+
+    <!-- Categories -->
+    
+<section id="categories">
+    <h2>Shop By Category</h2>
+
+    <div class="category-container">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500"
+            alt="Women's Fashion">
+            <h3>Women's Fashion</h3>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500"
+            alt="Men's Fashion">
+            <h3>Men's Fashion</h3>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500"
+            alt="Bags">
+            <h3>Bags & Accessories</h3>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+            alt="Shoes">
+            <h3>Shoes Collection</h3>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Products -->
+    
+<section id="products">
+
+    <h2>Our Latest Products</h2>
+
+    <div class="product-container" id="product-list">
+
+        <!-- Products will appear here using JavaScript -->
+
+    </div>
+
+</section>
+
+
+<!-- Shopping Cart Section -->
+
+<section id="cart">
+
+    <h2>My Shopping Cart 🛒</h2>
+
+    <div id="cart-items">
+
+        <p class="empty-cart">
+            Your cart is empty!
+        </p>
+
+    </div>
+
+    <div class="cart-total">
+
+        <h3>
+            Total: Rs. <span id="total-price">0</span>
+        </h3>
+
+        <button class="checkout-btn">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- Contact -->
+    
+<!-- Contact Section -->
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p class="contact-subtitle">
+        Have questions? We would love to hear from you!
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-details">
+
+            <h3>Get In Touch</h3>
+
+            <p>📍 Address: Karachi, Pakistan</p>
+
+            <p>📞 Phone: +92 300 1234567</p>
+
+            <p>📧 Email: zobia@example.com</p>
+
+            <p>🕒 Working Hours: Monday - Saturday</p>
+
+            <p>⏰ Timing: 9:00 AM - 8:00 PM</p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h3>Send Us a Message</h3>
+
+            <form id="contact-form">
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    id="customer-email"
+                    placeholder="Your Email"
+                    required>
+
+                <input
+                    type="text"
+                    id="customer-subject"
+                    placeholder="Subject"
+                    required>
+
+                <textarea
+                    id="customer-message"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="form-status"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
